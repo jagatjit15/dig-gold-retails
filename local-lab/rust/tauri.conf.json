@@ -1,0 +1,27 @@
+{
+  "productName": "Swarna Lab",
+  "version": "0.1.0",
+  "identifier": "in.swarna.local.lab",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Swarna Â· Local lab",
+        "width": 1180,
+        "height": 800,
+        "minWidth": 880,
+        "minHeight": 640, "visible": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'"
+    },
+    "withGlobalTauri": true
+  },
+  "bundle": {
+    "active": false,
+    "icon": []
+  }
+}

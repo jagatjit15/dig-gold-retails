@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Shared phone workflows"
+  short_description: "Shared phone workflows for SwarnaERP workflows"
+  default_prompt: "Use $swarna-mobile to specify Cloud phone scanning, responsive screens, shared stock, sync, accessibility and mobile acceptance tests for SwarnaERP."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Data protection review"
+  short_description: "Data protection review for SwarnaERP workflows"
+  default_prompt: "Use $swarna-privacy to review SwarnaERP collection, sensitive identifiers, permissions, consent, exports, logs or compliance changes."

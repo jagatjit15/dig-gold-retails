@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Release evidence"
+  short_description: "Release evidence for SwarnaERP workflows"
+  default_prompt: "Use $swarna-quality to qualify a SwarnaERP release or build a regression plan for a proposed ERP change."

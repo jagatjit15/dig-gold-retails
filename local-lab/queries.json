@@ -1,0 +1,9 @@
+{
+  "lookup": "SELECT data FROM item WHERE id=?1",
+  "receipt": "SELECT data FROM receipt WHERE no=?1",
+  "history": "SELECT json_group_array(json(data)) FROM (SELECT data FROM receipt ORDER BY no DESC LIMIT 30)",
+  "post": "INSERT INTO post(request,payload) VALUES(?1,?2)",
+  "result": "SELECT data FROM receipt WHERE request=?1",
+  "save": "INSERT OR REPLACE INTO settings VALUES(1,?1)",
+  "load": "SELECT data FROM settings WHERE id=1"
+}

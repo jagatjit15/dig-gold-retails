@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Stock and custody"
+  short_description: "Stock and custody for SwarnaERP workflows"
+  default_prompt: "Use $swarna-stock to plan or verify SwarnaERP tag intake, lot splits, transfers, audits, repairs or karigar custody."

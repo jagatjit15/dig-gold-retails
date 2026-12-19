@@ -1,0 +1,10 @@
+bin/
+obj/
+target/
+gen/
+*.db*
+*.backup
+node_modules/
+dist/
+*.local
+*.log

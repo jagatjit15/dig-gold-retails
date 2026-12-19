@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Delivery planning"
+  short_description: "Delivery planning for SwarnaERP workflows"
+  default_prompt: "Use $swarna-delivery to break a SwarnaERP feature into scoped engineering tickets, dependencies, review assignments and release criteria."

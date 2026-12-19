@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Windows offline delivery"
+  short_description: "Windows offline delivery for SwarnaERP workflows"
+  default_prompt: "Use $swarna-local to package or evaluate Local installation, offline authentication, device activation, peripheral support and update rollback."

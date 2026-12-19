@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>Swarna Local</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="entry" hidden><aside><strong class="mark">◇ Swarna</strong><div><small>LOCAL EDITION &nbsp; / &nbsp; 01</small><h1>From the safe<br>to the counter.</h1><p>Keep stock records, prepare estimates and print quotations on this computer.</p></div><small>OFFLINE &nbsp; · &nbsp; OWNER WORKSPACE</small></aside>
+<form id="access" autocomplete="off">
+<small id="eyebrow"></small><h2 id="welcome"></h2>
+<div id="setup">
+<label>Shop name<input id="shop" maxlength="60" placeholder="Name to print on quotes"></label>
+<label>Owner name<input id="owner" maxlength="40" placeholder="Your name"></label></div>
+<label>Owner passphrase<input id="password" type="password" required autocomplete="off" minlength="14" maxlength="128"></label>
+<label id="repeat">Confirm passphrase<input type="password" id="again" autocomplete="off" maxlength="128"></label>
+<p id="hint"></p>
+<p id="accessError" role="alert"></p>
+<button id="enter" class="primary"></button><button id="recover" type="button">Restore an existing shop</button>
+</form></div>
+<div id="workspace" hidden>
+<header><strong class="mark">◇ Swarna</strong><nav><button data-tab="stock" class="active">Inventory</button><button data-tab="quotes">Quotations</button><button data-tab="studio">Print studio</button></nav><button id="backup">Back up</button><button id="lock">Lock</button></header>
+<main>
+<div class="row identity"><b id="identity"></b><small>LOCAL &nbsp; / &nbsp; EARLY ACCESS</small></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="stock">
+<div class="heading"><div><small id="stats"></small><h1>Gold inventory</h1></div><button id="new" class="primary">+ Receive piece</button></div>
+<div class="grid"><article><form id="searchForm" class="row"><input id="search" aria-label="Find a tag" placeholder="Scan a tag or search by name"><button>Find</button></form>
+<div class="row"><small id="found"></small><button id="reset">Show latest</button></div>
+<div id="items"></div></article>
+<article><div class="row"><h2>New quote</h2><button id="clear">Clear</button></div>
+<div id="selection"></div>
+<div class="pricing"><div><label id="basis" for="rate">Gold rate / g (₹)</label><input id="rate" inputmode="decimal" placeholder="Today's rate"></div>
+<div><label for="making">Making / g (₹)</label><input id="making" value="0" inputmode="decimal"></div></div>
+<div class="row sum"><span>Estimate</span><strong id="total">—</strong></div>
+<p>Metal and making only. Stone charges and tax excluded. Stock stays available.</p>
+<button class="primary wide" id="saveQuote" disabled>Save &amp; preview</button></article></div>
+</section>
+<section id="quotes" hidden><div class="heading"><h1>Quotations</h1><small>25 MOST RECENT</small></div><article>
+<form id="find" class="row"><input id="number" aria-label="Quote number" required pattern="[0-9]+" placeholder="Enter a quote number"><button>Find quote</button></form><div id="history"></div></article></section>
+<section id="studio" hidden><div class="heading"><h1>Print studio</h1><button id="print" class="primary" disabled>Print / Save PDF</button></div>
+<div class="grid studio"><article>
+<h2>Shop design</h2>
+<label>Logo · PNG or JPEG up to 1 MB<input type="file" id="logo" accept="image/png,image/jpeg"></label><button id="remove">Remove logo</button>
+<label>Layout<select id="layout"><option>Heritage</option><option>Minimal</option><option>Classic</option></select></label>
+<label>Paper<select id="paper"><option>A4</option><option>A5</option><option>80 mm</option></select></label>
+<label>Accent<input type="color" id="accent"></label>
+<label>Footer<input id="footer" maxlength="110"></label>
+<label><input type="checkbox" id="sign"> Add signature line</label>
+<button id="save" class="primary wide">Save shop design</button>
+<p>One design per shop. Reprints use your current design with original quote amounts.</p>
+</article><article id="sheet"></article></div></section>
+</main></div>
+<dialog id="intake"><form id="add"><h2>Receive a gold piece</h2>
+<label>Unique tag<input required maxlength="32" id="tag" autofocus placeholder="Scan or type a tag"></label>
+<label>Item name<input id="name" required maxlength="70" placeholder="e.g. Lotus pendant"></label>
+<label>Purity<select id="purity"><option>22K</option><option>18K</option><option>24K</option></select></label>
+<div class="row"><label>Gross weight (g)<input id="gross" inputmode="decimal" required placeholder="0.000"></label>
+<label>Stone weight (g)<input id="stone" value="0" inputmode="decimal" required></label></div>
+<p>Check the tag and weights. This release supports intake only, without edits or removals.</p>
+<p role="alert" id="intakeError"></p>
+<div class="row"><button id="cancel" type="button">Cancel</button><button id="receive" class="primary">Add to inventory</button></div></form></dialog>
+<script src="app.js"></script></body></html>

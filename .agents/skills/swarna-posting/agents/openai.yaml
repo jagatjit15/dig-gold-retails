@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Ledger and checkout"
+  short_description: "Ledger and checkout for SwarnaERP workflows"
+  default_prompt: "Use $swarna-posting to review or implement SwarnaERP prices, sale posting, tender reconciliation, invoices, refunds and old gold."

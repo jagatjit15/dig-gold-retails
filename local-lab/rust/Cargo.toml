@@ -1,0 +1,21 @@
+[package]
+name = "swarna-lab"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+tauri = "2"
+serde_json = "1"
+rusqlite = { version="0.44", features=["bundled"] }
+
+[profile.dev]
+debug = 0
+
+[features]
+default = ['custom-protocol']
+custom-protocol = ['tauri/custom-protocol']
+[profile.dev.package.swarna-lab]
+opt-level = 3

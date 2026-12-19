@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarna | Backup and recovery"
+  short_description: "Backup and recovery for SwarnaERP workflows"
+  default_prompt: "Use $swarna-recovery to design or verify SwarnaERP USB backups, disaster recovery, migration, restore or authority handoff."

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; base-uri 'none'; form-action 'none'">
+<title>Swarna · Counter</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><strong><b>◇</b> Swarna</strong><nav><button data-tab="counter" class="active">Checkout</button><button data-tab="sales">Receipts</button><button data-tab="studio">Print studio</button></nav><small>● &nbsp; Local demo</small></header>
+<main>
+<div id="notice" role="status">Synthetic inventory only · No customer information required</div>
+<section id="counter">
+<div class="heading"><div><small>SALES COUNTER</small><h1>New sale</h1></div><div class="rate">22K gold &nbsp; <b>₹6,000 / g</b><br>Making &nbsp; ₹100 / g</div></div>
+<div class="grid"><article>
+<form id="scan"><label for="tag">Scan or enter a tag</label><div class="row"><input id="tag" maxlength="10" autofocus autocomplete="off" placeholder="Try SG-00001"><button class="gold">Add piece</button></div></form>
+<div class="row"><h3>Sample pieces</h3><button id="more">Next six →</button></div>
+<div id="pieces"></div>
+</article>
+<article class="bag"><div class="row"><h2>Sale summary</h2><button id="clear">Clear</button></div>
+<div id="lines"></div><div class="row sum"><span>Total</span><strong id="total"></strong></div>
+<p>Cash simulation · No taxes or payment collected</p>
+<button class="primary" id="sell">Review cash sale</button></article></div></section>
+<section id="sales" hidden><div class="heading"><h1>Receipts</h1><small>Last 30 demo sales</small></div><article><form class="row" id="find"><input id="number" aria-label="Receipt number" placeholder="Enter receipt number"><button class="gold">Find receipt</button></form><div id="history"></div></article></section>
+<section id="studio" hidden><div class="heading"><h1>Print studio</h1><button id="print" class="primary">Print / Save PDF</button></div>
+<div class="grid studio"><article>
+<h2>Shop identity</h2>
+<label>Display name<input id="shop" maxlength="54"></label>
+<label>Logo · PNG or JPEG up to 1 MB<input type="file" id="logo" accept="image/png,image/jpeg"></label><button id="remove">Remove logo</button>
+<label>Layout<select id="layout"><option>Heritage</option><option>Minimal</option><option>Classic</option></select></label>
+<label>Paper<select id="paper"><option>A4</option><option>A5</option><option>80 mm</option></select></label>
+<label>Accent<input type="color" id="accent"></label>
+<label>Footer<input id="footer" maxlength="110"></label>
+<label><input type="checkbox" id="weight"> Show net weights</label>
+<label><input type="checkbox" id="sign"> Add signature line</label>
+<button id="save" class="primary">Save on this device</button>
+<p>Use sample branding only. Saving replaces this device’s design. Reprints use the selected design.</p>
+</article><div><div class="row"><h3 id="previewTitle">Preview</h3><button id="sample">Use sample</button></div><article id="sheet"></article></div></div></section>
+</main><dialog id="confirm"><h2>Confirm demo sale</h2><p id="question"></p><div class="row"><button id="cancel">Go back</button><button id="commit" class="primary">Confirm cash</button></div></dialog>
+<script src="app.js"></script></body></html>
